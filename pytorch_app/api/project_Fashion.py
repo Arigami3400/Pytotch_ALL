@@ -1,6 +1,5 @@
 from fastapi import APIRouter, UploadFile, HTTPException, File
 import io
-import uvicorn
 import torch
 from torchvision import transforms
 import torch.nn as nn
